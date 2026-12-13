@@ -88,7 +88,7 @@
             <mxPoint x="550" y="540" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="-KsWz21qaXya-xGIXjoP-25" value="State tracking" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="-KsWz21qaXya-xGIXjoP-25" value="Variable infering" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="750" y="440" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
