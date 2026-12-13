@@ -46,8 +46,8 @@
         <mxCell id="-KsWz21qaXya-xGIXjoP-13" value="Algorithm Model" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="540" y="310" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="-KsWz21qaXya-xGIXjoP-14" value="Algorithm Model" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="550" y="320" width="120" height="60" as="geometry" />
+        <mxCell id="-KsWz21qaXya-xGIXjoP-14" value="NLP" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="310" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
