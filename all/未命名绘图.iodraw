@@ -30,8 +30,8 @@
         </mxCell>
         <mxCell id="-KsWz21qaXya-xGIXjoP-9" value="Use" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="160" relative="1" as="geometry">
-            <mxPoint x="320" y="390" as="sourcePoint" />
-            <mxPoint x="480" y="390" as="targetPoint" />
+            <mxPoint x="440" y="239.5" as="sourcePoint" />
+            <mxPoint x="600" y="239.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
