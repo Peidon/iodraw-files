@@ -79,8 +79,8 @@
         <mxCell id="-KsWz21qaXya-xGIXjoP-21" value="Task Flow" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="540" y="500" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="-KsWz21qaXya-xGIXjoP-22" value="Task Flow" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="550" y="510" width="120" height="60" as="geometry" />
+        <mxCell id="-KsWz21qaXya-xGIXjoP-22" value="Action Server" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="590" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
