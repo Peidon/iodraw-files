@@ -61,8 +61,8 @@
         <mxCell id="-KsWz21qaXya-xGIXjoP-17" value="Context service" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="540" y="350" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="-KsWz21qaXya-xGIXjoP-18" value="Context service" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="550" y="360" width="120" height="60" as="geometry" />
+        <mxCell id="-KsWz21qaXya-xGIXjoP-18" value="State tracking" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="420" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
