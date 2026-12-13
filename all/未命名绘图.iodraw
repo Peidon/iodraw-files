@@ -13,7 +13,7 @@
         <mxCell id="-KsWz21qaXya-xGIXjoP-4" value="Dialogue Management System" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="160" y="350" width="280" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="-KsWz21qaXya-xGIXjoP-5" value="Task Flow" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="-KsWz21qaXya-xGIXjoP-5" value="Solution Level" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="160" y="500" width="280" height="60" as="geometry" />
         </mxCell>
         <mxCell id="-KsWz21qaXya-xGIXjoP-7" value="" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;" edge="1" parent="1">
