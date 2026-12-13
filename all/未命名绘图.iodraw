@@ -28,6 +28,12 @@
             <mxPoint x="299.5" y="430" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="-KsWz21qaXya-xGIXjoP-9" value="Use" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="320" y="390" as="sourcePoint" />
+            <mxPoint x="480" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
