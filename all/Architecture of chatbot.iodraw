@@ -43,7 +43,7 @@
             <mxPoint x="540" y="340" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="-KsWz21qaXya-xGIXjoP-13" value="Algorithm Model" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="-KsWz21qaXya-xGIXjoP-13" value="Algorithm service" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="540" y="260" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="-KsWz21qaXya-xGIXjoP-14" value="NLP service" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
@@ -123,9 +123,6 @@
             <mxPoint x="660" y="290" as="sourcePoint" />
             <mxPoint x="760" y="470" as="targetPoint" />
           </mxGeometry>
-        </mxCell>
-        <mxCell id="-KsWz21qaXya-xGIXjoP-32" value="ChatBot" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="160" y="90" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
